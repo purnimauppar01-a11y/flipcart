@@ -1,0 +1,65 @@
+.nav
+{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+.profile button{
+    column-rule-color:black ;
+    background-color:pink;
+    border-radius: 2px;
+}
+.profile button:hover{
+    background-color: aliceblue;
+    color: black;
+}
+.profile input:{
+    columns: black;
+    border border-radius: 2px;
+}
+.profile select
+{
+    color: black;
+    background-color: papayawhip;
+    border-radius: 2px;
+}
+.profile textarea
+{
+    color: black;
+    background-color: aliceblue;
+    border-radius: 2px;
+}
+.profile select:havour{
+background-color: aliceblue;
+color: black;
+
+}
+.profile textarea:hover{
+  background-color: aliceblue;
+  color: black;
+}
+.profile input{
+    columns: black;
+border-radius: 2px;
+}
+.profile select{
+    color: black;
+    background-color: aliceblue;
+    border-radius: 2px;
+}
+.profile textarea{
+    color: black;
+    background-color: aliceblue;
+    border-radius: 2px;
+}
+.profile select:hover{
+    background-color: aliceblue;
+    color: black;
+}
+.profile textarea:hover{
+    background-color: aliceblue;
+    color: black;
+
+}

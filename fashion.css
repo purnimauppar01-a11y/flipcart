@@ -1,0 +1,97 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* Navbar */
+.navbar {
+    background-color: #0c0d0f;
+    padding: 10px;
+    display: flex;
+    align-items: center;
+}
+
+.logo {
+    color: white;
+    font-size: 24px;
+    font-weight: bold;
+    margin-right: 20px;
+}
+
+.navbar input {
+    flex: 1;
+    padding: 8px;
+    border: none;
+    border-radius: 3px;
+}
+
+.login-btn {
+    margin-left: 15px;
+    padding: 8px 15px;
+    background: white;
+    color: #fbfdff;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+/* Categories */
+.categories {
+    display: flex;
+    justify-content: space-around;
+    padding: 10px;
+    background: #8547dc;
+    border-bottom: 1px solid #ddd;
+}
+
+.categories div {
+    cursor: pointer;
+    font-weight: 500;
+}
+
+/* Products */
+.products {
+    display: flex;
+    justify-content: center;
+    gap: 200px;
+    padding: 20px;
+    background: #5b8ad0;
+}
+
+.card {
+    background: rgb(253, 251, 247);
+    width: 300px;
+    padding: 50px;
+    text-align: center;
+    border-radius: 20px;
+}
+
+.card img {
+    width: 500%;
+}
+
+.card h3 {
+    margin: 10px 0;
+}
+
+.card p {
+    color: rgb(9, 10, 9);
+    font-weight: bold;
+}
+
+.card button {
+    margin-top: 10px;
+    padding: 8px;
+    width: 100%;
+    background: #ff9f00;
+    border: none;
+    color: white;
+    cursor: pointer;
+}
+.responsive-img{
+    width:250px;
+    height: 270px;
+    max-width: 230px;
+}
